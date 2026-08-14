@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"
+    crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <title>今日の気持ち</title>
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-custom" data-bs-theme="dark">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold" href="#">今日の気持ち</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="container pt-5">
+    <h2 class="h3 fw-bold mb-4">今日あったことや、今の気持ちを教えてね</h2>
+
+    <div class="row">
+      <div class="col-sm-9 col-lg-6">
+        <div class="mb-3">
+          <input type="text" class="form-control mb-3" id="user-input" placeholder="例：ちょっと疲れた">
+
+          <div class="text-end">
+            <button class="btn btn-custom" id="cheer-button">完了</button>
+          </div>
+        </div>
+
+        <div id="result-area" class="mt-3"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
